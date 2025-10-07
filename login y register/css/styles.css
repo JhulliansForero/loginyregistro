@@ -1,0 +1,79 @@
+body {
+    background: #222;         /* Color de fondo de la página */
+    margin: 0;                /* Elimina el margen por defecto */
+    font-family: Arial, sans-serif; /* Fuente del texto */
+}
+
+.section-center {
+    display: flex;            /* Usa modelo flexbox */
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+    min-height: 100vh;        /* Altura mínima: 100% de la ventana */
+}
+
+.box {
+    background: #faf7ea;      /* Color de fondo de la caja */
+    border-radius: 20px;      /* Bordes redondeados */
+    padding: 32px 24px;       /* Espacio interno */
+    text-align: center;       /* Centra el texto */
+    min-width: 320px;         /* Ancho mínimo */
+}
+
+.titulo {
+    color: #7a5522;           /* Color del texto */
+    font-size: 1.3rem;        /* Tamaño de fuente */
+    margin-bottom: 24px;      /* Espacio debajo */
+    font-weight: bold;        /* Texto en negrita */
+}
+
+.formulario {
+    display: flex;            /* Usa flexbox */
+    flex-direction: column;   /* Organiza en columna */
+    gap: 12px;                /* Espacio entre elementos */
+    margin-bottom: 16px;      /* Espacio debajo */
+}
+
+.campo {
+    padding: 10px;            /* Espacio interno */
+    border-radius: 10px;      /* Bordes redondeados */
+    border: 1px solid #e0dccf;/* Borde delgado y color */
+    background: #fff;         /* Fondo blanco */
+    font-size: 1rem;          /* Tamaño de fuente */
+}
+
+.boton {
+    background: #7a5522;      /* Fondo del botón */
+    color: #faf7ea;           /* Color del texto */
+    border: none;             /* Sin borde */
+    border-radius: 10px;      /* Bordes redondeados */
+    padding: 10px;            /* Espacio interno */
+    font-size: 1rem;          /* Tamaño de fuente */
+    font-weight: bold;        /* Negrita */
+    cursor: pointer;          /* Cambia el cursor al pasar */
+}
+
+.divisor {
+    margin: 18px 0 12px 0;    /* Espacio alrededor */
+    color: #7a5522;           /* Color del texto */
+    font-weight: bold;        /* Negrita */
+}
+
+.boton-google {
+    background: #fff;         /* Fondo blanco */
+    color: #7a5522;           /* Color del texto */
+    border: 1px solid #e0dccf;/* Borde delgado */
+    border-radius: 10px;      /* Bordes redondeados */
+    padding: 10px;            /* Espacio interno */
+    font-size: 1rem;          /* Tamaño de fuente */
+    font-weight: bold;        /* Negrita */
+    cursor: pointer;          /* Cambia el cursor */
+    display: flex;            /* Usa flexbox */
+    align-items: center;      /* Centra verticalmente */
+    justify-content: center;  /* Centra horizontalmente */
+    gap: 8px;                 /* Espacio entre elementos */
+}
+
+.logo-google {
+    width: 22px;              /* Ancho de la imagen */
+    height: 22px;             /* Alto de la imagen */
+}

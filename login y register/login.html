@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <section class="section-center">
+        <div class="box">
+            <h2 class="titulo">Entre rocas y cristales.com</h2>
+            <form class="formulario" action="login.php" method="POST">
+                <!-- 
+                    action="login.php": Indica la ruta del archivo PHP que recibirá y procesará los datos del formulario cuando el usuario haga clic en "Iniciar sesión".
+                    method="POST": Especifica que los datos del formulario se enviarán usando el método POST, lo que significa que la información no será visible en la URL y es más seguro para enviar datos sensibles como contraseñas.
+                -->
+                <input type="text" class="campo" name="usuario" placeholder="Usuario" required>
+                <input type="password" class="campo" name="clave" placeholder="Contraseña" required>
+                <button type="submit" class="boton">Iniciar sesión</button>
+            </form>
+            <div class="divisor">o</div>
+            <button class="boton-google">
+                <img src="./img/google.jfif" alt="Google" class="logo-google">
+                Google
+            </button>
+            <div style="margin-top:16px;">
+                ¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
